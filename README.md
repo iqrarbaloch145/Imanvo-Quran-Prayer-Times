@@ -1,6 +1,6 @@
 # Privacy Policy for Imanvo (ایمانوو)
 
-**Effective Date:** November 2026 (applies to version 1.3 and later)  
+**Effective Date:** December 2026 (applies to version 1.3, build 9 and later)  
 **Developer:** Muhammad Iqrar  
 **Developer Contact:** muhammadiqrarjrw@gmail.com  
 **Repository:** https://github.com/iqrarbaloch145/Imanvo-Quran-Prayer-Times  
@@ -9,10 +9,10 @@
 ---
 
 ## 1. Overview & Privacy Commitment
-**Imanvo** ("Faith, Every Day." / "ہر دن، ایمان کے ساتھ") is built with a **Privacy-First, Zero-Tracking** design. We believe personal worship, Holy Quran reading habits, and spiritual supplications should remain private to the individual user.
+**Imanvo** ("Faith, Every Day." / "ہر دن، ایمان کے ساتھ") is private by design. We believe personal worship, Holy Quran reading habits, and spiritual supplications should remain private to the individual user.
 
 * **No Accounts Required:** You do not need to register, log in, or provide any personal details to use any feature of Imanvo.
-* **No Third-Party Analytics or Trackers:** The app contains no analytics SDKs, no advertising networks, no advertising ID, and no tracking pixels.
+* **No Ads or Analytics:** The app contains no ads, no analytics SDKs, and does not use the advertising ID.
 * **No Data Selling:** We never sell, lease, or monetize your information under any circumstances.
 * **No Developer Server:** Imanvo has no backend of its own. The developer never receives your location, your prayer log, or any other personal data.
 
@@ -20,12 +20,14 @@
 
 ## 2. Permissions & Data Usage
 
-### A. Location Information (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)
+### A. Location Information (ACCESS_COARSE_LOCATION)
+* **Optional and approximate:** Imanvo asks only for approximate location, only after you tap a button, and uses it only while the app is open. It never uses location in the background. (Builds before 9 could also ask for precise location.)
 * **Purpose:** Your location is used only to work out prayer times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) and the Qibla direction toward the Holy Kaaba in Makkah.
-* **Sent to the AlAdhan prayer-times service:** When you are online, your latitude and longitude are sent over an encrypted HTTPS connection to the AlAdhan API (`api.aladhan.com`) to fetch that day's prayer timetable. They are used only for that request. Imanvo does not store them on any server and does not use them for tracking or advertising.
+* **Sent to the AlAdhan prayer-times service:** When you are online, your latitude and longitude are sent over an encrypted HTTPS connection to the AlAdhan API (`api.aladhan.com`) to fetch that day's prayer timetable. They are sent solely to fetch prayer times for that place. Imanvo has no server, so it does not store your location on one, and it does not use your location for ads or analytics. If you picked a city, the city's coordinates are sent instead.
 * **City name lookup:** To show your city name, the app asks the phone's built-in Android location service (Geocoder) to turn your coordinates into a city name. This is handled by your phone's system service provider.
-* **Offline calculation:** When there is no internet, prayer times and the Qibla direction are calculated entirely on your device.
-* **User Control:** Location is optional. You can deny GPS access and choose your city from the built-in list of 140+ cities at any time. In that case only the chosen city's coordinates are used, never your device's position.
+* **Works offline:** Prayer times and the Qibla direction are calculated on your device and work offline. When you are online, the times from AlAdhan are shown.
+* **Saved on your phone:** Your last location or chosen city is saved in the app's private storage, so prayer times work offline.
+* **User Control:** Location is optional. You can refuse location access and choose your city from the built-in list of 140+ cities at any time. In that case only the chosen city's coordinates are used, never your device's position.
 
 ### B. Device Sensors (Magnetometer & Accelerometer)
 * **Purpose:** Used in real time only to point the Qibla compass. Sensor data is never logged or stored.
@@ -36,7 +38,7 @@
 * **User Control:** Each prayer alert can be set to sound, silent, or off inside the app, and notifications can be turned off in Android Settings.
 
 ### D. Data Stored Only on Your Device
-The following stays inside the app's private storage on your phone and is never uploaded:
+The following stays inside the app's private storage on your phone. It is not sent to us or to any other service, and it is left out of Google cloud backup. If you move to a new phone with a direct phone-to-phone transfer, Android may copy it across:
 * Holy Quran bookmarks and last-read Surah and Ayah
 * Salah Tracker prayer log and Qada (make-up) counts
 * Tasbeeh and custom Dhikr counts
@@ -52,11 +54,12 @@ The following stays inside the app's private storage on your phone and is never 
 ---
 
 ## 3. Third-Party Network Services
-Most of Imanvo works offline. When you are online, the app connects to:
+The Quran text, duas, Tasbeeh, Qibla and prayer-time calculation work offline. When you are online, the app uses:
 
 | Service | What is sent | Why |
 |---|---|---|
-| AlAdhan API (`api.aladhan.com`) | Latitude, longitude, date, and calculation method | To fetch accurate daily prayer times |
+| AlAdhan API (`api.aladhan.com`) | Latitude and longitude, date, time zone, calculation method, and Asr setting | To fetch accurate daily prayer times |
+| Your phone's Android location service (Geocoder) | Latitude and longitude, only when you use your location | To show your city name |
 | islamic.network CDN (`cdn.islamic.network`) | Only the number of the ayah being played or downloaded | To stream or download Quran recitation by Mishary Rashid Alafasy |
 
 All connections use encrypted HTTPS. No name, account, advertising ID, or device identifier is sent. Like any internet service, these providers can see your device's IP address when the app connects to them, under their own privacy policies.
@@ -69,7 +72,7 @@ Because everything is stored on your device, you are always in control:
 * Clear all app data in **Android Settings → Apps → Imanvo → Storage → Clear data**.
 * Uninstalling the app removes all of its data from your phone.
 
-There is no copy on any server, so there is nothing else to request or delete.
+Imanvo has no server and keeps no copy, so there is nothing else to request from us.
 
 ---
 
