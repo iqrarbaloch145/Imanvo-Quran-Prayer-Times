@@ -1,6 +1,6 @@
 # Privacy Policy for Imanvo (ایمانوو)
 
-**Effective Date:** December 2026 (applies to version 1.3, build 9 and later)  
+**Effective Date:** December 2026 (applies to version 1.4, build 10 and later)  
 **Developer:** Muhammad Iqrar  
 **Developer Contact:** muhammadiqrarjrw@gmail.com  
 **Repository:** https://github.com/iqrarbaloch145/Imanvo-Quran-Prayer-Times  
@@ -33,7 +33,7 @@
 * **Purpose:** Used in real time only to point the Qibla compass. Sensor data is never logged or stored.
 
 ### C. Notifications & Alarms (POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM, RECEIVE_BOOT_COMPLETED, VIBRATE)
-* **Purpose:** Delivers optional prayer-time alerts, optional reminders a few minutes before each prayer, and optional Daily Dua reminders.
+* **Purpose:** Delivers optional prayer-time alerts, optional reminders a few minutes before each prayer, optional Suhoor, Iftar and Friday reminders, and optional Daily Dua reminders.
 * **Local Scheduling:** All alerts are scheduled on your device with Android's AlarmManager. They are set up again after the phone restarts. No push servers are used.
 * **User Control:** Each prayer alert can be set to sound, silent, or off inside the app, and notifications can be turned off in Android Settings.
 
@@ -45,10 +45,12 @@ The following stays inside the app's private storage on your phone. It is not se
 * Learned Names of Allah and morning/evening azkar progress
 * Prayer alert, calculation, language, and theme settings
 * Downloaded Quran recitation audio files
+* A copy of any Azan recording you choose as your alert sound
 * Data shown in the home-screen widgets (next prayer, Tasbeeh, Qibla)
 
 ### E. Sharing
-* When you tap **Share image** on an ayah, the app creates the picture on your phone and hands it to the Android share menu. Nothing is shared unless you choose an app to share it with.
+* When you tap **Save a backup**, the app writes a file with your bookmarks, prayer log, counts and settings to the place you choose. It does not contain your city or location. The app does not send it anywhere; where you keep it is up to you.
+* When you share an ayah, a dua or a Name of Allah as a picture, the app creates the picture on your phone and hands it to the Android share menu. Nothing is shared unless you choose an app to share it with.
 * Shared images and the **Share with family** message include the Imanvo name and a link / QR code to the app's Google Play page. No personal information is added to them.
 
 ---
