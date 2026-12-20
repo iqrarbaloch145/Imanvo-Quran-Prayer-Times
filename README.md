@@ -1,6 +1,6 @@
 # Privacy Policy for Imanvo (ایمانوو)
 
-**Effective Date:** December 2026 (applies to version 1.4, build 10 and later)  
+**Effective Date:** December 2026 (applies to version 1.5, build 11 and later)  
 **Developer:** Muhammad Iqrar  
 **Developer Contact:** muhammadiqrarjrw@gmail.com  
 **Repository:** https://github.com/iqrarbaloch145/Imanvo-Quran-Prayer-Times  
@@ -39,7 +39,7 @@
 
 ### D. Data Stored Only on Your Device
 The following stays inside the app's private storage on your phone. It is not sent to us or to any other service, and it is left out of Google cloud backup. If you move to a new phone with a direct phone-to-phone transfer, Android may copy it across:
-* Holy Quran bookmarks and last-read Surah and Ayah
+* Holy Quran bookmarks, last-read Surah and Ayah, and your Khatam (reading) plan progress
 * Salah Tracker prayer log and Qada (make-up) counts
 * Tasbeeh and custom Dhikr counts
 * Learned Names of Allah and morning/evening azkar progress
@@ -49,7 +49,7 @@ The following stays inside the app's private storage on your phone. It is not se
 * Data shown in the home-screen widgets (next prayer, Tasbeeh, Qibla)
 
 ### E. Sharing
-* When you tap **Save a backup**, the app writes a file with your bookmarks, prayer log, counts and settings to the place you choose. It does not contain your city or location. The app does not send it anywhere; where you keep it is up to you.
+* When you tap **Save a backup**, the app writes a file with your bookmarks, Khatam plan, prayer log, counts and settings to the place you choose. It does not contain your city or location. The app does not send it anywhere; where you keep it is up to you.
 * When you share an ayah, a dua or a Name of Allah as a picture, the app creates the picture on your phone and hands it to the Android share menu. Nothing is shared unless you choose an app to share it with.
 * Shared images and the **Share with family** message include the Imanvo name and a link / QR code to the app's Google Play page. No personal information is added to them.
 
